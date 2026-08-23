@@ -8,7 +8,7 @@
 
 <br />
 
-<a href="https://github.com/Specialz">
+<a href="https://github.com/Specia1z">
   <img src="https://img.shields.io/github/followers/Specia1z?label=Followers&style=flat-square&color=2E9EF7" alt="Followers" />
 </a>
 <a href="https://github.com/Specia1z?tab=repositories">
@@ -23,7 +23,7 @@
 ## `$ whoami`
 
 ```text
-Specialz
+Specia1z
 
 A full-stack developer focused on building reliable,
 maintainable and useful software.
@@ -72,12 +72,12 @@ and shipping products that actually work.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Specia1z&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Specia1z&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Specia1z&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Specia1z&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=Specia1z&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Specia1z&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
@@ -87,7 +87,7 @@ and shipping products that actually work.
 
 <div align="center">
 
-[![Specialz's activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Specia1z&theme=tokyo-night&hide_border=true)](https://github.com/Specia1z)
+[![Specia1z's activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Specia1z&theme=tokyo-night&hide_border=true)](https://github.com/Specia1z)
 
 </div>
 
